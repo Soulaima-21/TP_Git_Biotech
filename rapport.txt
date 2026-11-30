@@ -1,1 +1,12 @@
 TP Git Biotech - Rapport de TP
+
+Resume :
+Ce projet a ete realise a l'aide de Google Colab et GitHub pour la gestion des versions et le suivi du travail.
+Git permet de suivre l'evolution des fichiers, de comparer les versions et de securiser les protocoles et scripts.
+Ce TP a permis de maitriser les commandes de base (clone, add, commit, push) et la gestion des branches.
+
+Projet biotechnologique envisage :
+Extraction et caracterisation du chitosane, avec suivi des parametres experimentaux et reproductibilite des resultats.
+
+Specialite :
+Analyse Experimentale en Bio-industrie
